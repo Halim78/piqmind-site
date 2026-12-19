@@ -114,3 +114,7 @@ details ol, details ul { padding-left: 22px; }
   .premium { grid-template-columns: 1fr; padding: 26px; margin-bottom: 48px; }
   .doc { padding: 40px 0 56px; }
 }
+
+/* Marges latérales sur mobile : .doc, .post et .blog-home écrasaient le padding de .wrap */
+main.wrap { padding-left: 20px; padding-right: 20px; }
+@media (max-width: 600px) { main.wrap { padding-left: 18px; padding-right: 18px; } }
