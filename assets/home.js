@@ -66,7 +66,7 @@
     requestAnimationFrame(step);
   });
 
-  watch(document.querySelectorAll('.typed'), (el, now) => {
+  watch(document.querySelectorAll('.typed:not(.ask-demo .typed)'), (el, now) => {
     const txt = el.dataset.text;
     if (now) { el.textContent = txt; return; }
     const type = () => {
@@ -162,4 +162,57 @@
     if (e.key === 'ArrowRight') seek((audio.currentTime + 5) / audio.duration);
     if (e.key === 'ArrowLeft') seek((audio.currentTime - 5) / audio.duration);
   });
+})();
+
+// Démo « Demander un livre » : les champs se remplissent, une main clique sur Envoyer,
+// un fil en pointillé relie la demande à la notification, qui apparaît.
+(function () {
+  const demo = document.querySelector('.ask-demo');
+  if (!demo) return;
+  const fields = demo.querySelectorAll('.typed');
+  const lbl = demo.querySelector('.ask-lbl');
+  const LBL = lbl.textContent, SENT = 'Demande envoyée ✓';
+  const STEPS = ['is-hand', 'is-click', 'is-sent', 'is-link', 'is-notif', 'is-out'];
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    fields.forEach((f) => { f.textContent = f.dataset.text; });
+    lbl.textContent = SENT;
+    demo.classList.add('is-sent', 'is-link', 'is-notif');
+    return;
+  }
+
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const type = async (el) => {
+    const txt = el.dataset.text;
+    for (let i = 1; i <= txt.length; i++) { el.textContent = txt.slice(0, i); await wait(55); }
+  };
+
+  async function cycle() {
+    demo.classList.remove(...STEPS);
+    fields.forEach((f) => { f.textContent = ''; });
+    lbl.textContent = LBL;
+    await wait(400);
+    for (const f of fields) { await type(f); await wait(250); }
+    demo.classList.add('is-hand');                 // la main arrive sur le bouton
+    await wait(750);
+    demo.classList.add('is-click');                // clic
+    await wait(220);
+    demo.classList.remove('is-click');
+    demo.classList.add('is-sent');
+    lbl.textContent = SENT;
+    await wait(350);
+    demo.classList.add('is-link');                 // le fil se dessine
+    await wait(800);
+    demo.classList.add('is-notif');                // la notification apparaît
+    await wait(3200);
+    demo.classList.add('is-out');                  // tout s'efface, puis on recommence
+    await wait(700);
+    cycle();
+  }
+
+  let started = false;
+  const start = () => { if (!started) { started = true; cycle(); } };
+  if (!('IntersectionObserver' in window)) { start(); return; }
+  const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { start(); io.disconnect(); } }, { threshold: 0.4 });
+  io.observe(demo);
 })();

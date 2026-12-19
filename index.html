@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>piqMind — Écouter, annoter et retenir les idées des livres</title>
-<meta name="description" content="Près de 1 000 livres résumés à écouter avec une voix réaliste. Surligne, garde tes citations et révise les idées clés grâce aux quiz et aux rappels. App iPhone.">
+<title>piqMind — Livres résumés en 15 min, à lire ou à écouter</title>
+<meta name="description" content="Près de 1 000 livres résumés en idées clés, à lire ou écouter en 15 min environ. Lis plus vite et retiens grâce aux quiz et rappels. App iPhone gratuite.">
 <link rel="canonical" href="https://piqmind.app/">
+<link rel="alternate" hreflang="fr" href="https://piqmind.app/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F7F0E1">
 <meta name="apple-itunes-app" content="app-id=6837823139">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="piqMind">
-<meta property="og:title" content="piqMind — Les idées des livres, à écouter et à retenir">
-<meta property="og:description" content="Près de 1 000 livres à écouter, annoter et réviser avec des quiz et des rappels.">
+<meta property="og:title" content="piqMind — Les livres résumés en 15 min, à écouter et à retenir">
+<meta property="og:description" content="Près de 1 000 livres résumés en idées clés, à écouter en 15 minutes environ, puis à réviser avec des quiz et des rappels.">
 <meta property="og:url" content="https://piqmind.app/">
 <meta property="og:image" content="https://piqmind.app/assets/ecrans/accueil.jpg">
+<meta property="og:image:width" content="506">
+<meta property="og:image:height" content="1100">
 <meta property="og:image:alt" content="Écran d’accueil de l’app piqMind">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="piqMind — Les livres résumés en 15 min, à écouter et à retenir">
+<meta name="twitter:description" content="Près de 1 000 livres résumés en idées clés, à écouter en 15 minutes environ, puis à réviser.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Black.ttf" as="font" type="font/ttf" crossorigin>
@@ -50,7 +55,7 @@
       "operatingSystem": "iOS",
       "applicationCategory": "EducationalApplication",
       "inLanguage": "fr",
-      "description": "Une app pour écouter les idées clés de près de 1 000 livres avec une voix réaliste, surligner des passages, garder ses citations et réviser grâce à des quiz et des rappels.",
+      "description": "Une app de livres résumés : les idées clés de près de 1 000 livres, à lire ou à écouter en 15 minutes environ avec une voix réaliste, surligner des passages, garder ses citations et réviser grâce à des quiz et des rappels.",
       "downloadUrl": "https://apps.apple.com/app/id6837823139",
       "installUrl": "https://apps.apple.com/app/id6837823139",
       "image": "https://piqmind.app/assets/logo.png",
@@ -68,6 +73,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Combien de livres propose piqMind ?", "acceptedAnswer": { "@type": "Answer", "text": "Le catalogue approche les 1 000 livres, dans des catégories très variées : développement personnel, psychologie, argent, histoire, mais aussi comics ou cybermonde. De nouveaux titres arrivent régulièrement." } },
+        { "@type": "Question", "name": "Combien de temps faut-il pour un livre ?", "acceptedAnswer": { "@type": "Answer", "text": "Environ 15 minutes. Chaque livre est condensé en une dizaine d’idées clés, à lire ou à écouter. C’est la façon la plus simple de découvrir un livre quand on n’a pas le temps de tout lire." } },
         { "@type": "Question", "name": "Peut-on écouter les livres plutôt que les lire ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Chaque livre peut se lire ou s’écouter. Tu choisis une voix masculine ou féminine, et le texte défile pendant l’écoute." } },
         { "@type": "Question", "name": "Peut-on utiliser piqMind sans connexion ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, avec Premium : tu télécharges les livres qui t’intéressent et tu les retrouves hors ligne." } },
         { "@type": "Question", "name": "Comment piqMind aide-t-il à retenir ce qu’on lit ?", "acceptedAnswer": { "@type": "Answer", "text": "Après un livre, des quiz courts t’attendent, et des rappels de révision reviennent à des jours précis (le lendemain, quelques jours plus tard, puis au bout d’un mois) pour ancrer les idées avant de les oublier." } },
@@ -83,11 +89,12 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="assets/logo.png" alt="" width="34" height="34">piqMind</a>
+    <a class="brand" href="./"><img src="assets/logo.png" alt="" width="34" height="34">piqMind</a>
     <nav class="nav" aria-label="Menu principal">
       <a href="#fonctionnalites">Fonctionnalités</a>
       <a class="hide-sm" href="#demande">Demander un livre</a>
       <a class="hide-sm" href="#faq">Questions</a>
+      <a class="hide-sm" href="blog/">Blog</a>
       <a href="support.html">Aide</a>
     </nav>
     <a class="nav-cta" href="https://apps.apple.com/app/id6837823139" rel="noopener" aria-label="Télécharger piqMind sur l’App Store">
@@ -103,7 +110,7 @@
   <section class="hero2">
     <div>
       <span class="avail"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.160-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>Disponible sur iPhone</span>
-      <h1>Les idées des livres, <em>à écouter et à retenir.</em></h1>
+      <h1><span class="h1-l">Les livres en 15 min,</span> <em class="h1-l">à écouter et à retenir.</em></h1>
       <p class="lead">Explore près de <span class="tilt">1 000 livres</span> dans des univers variés.</p>
       <ul class="lead-list">
         <li><span class="ib c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>Écoute</span>avec des voix réalistes</li>
@@ -303,8 +310,13 @@
           <div class="ask-head"><span class="tile c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M12 9v6M9 12h6"/></svg></span>Demander un livre</div>
           <label>Titre<span class="field"><span class="typed" data-text="Le livre que tu cherches"></span></span></label>
           <label>Auteur<span class="field"><span class="typed" data-text="Son auteur" data-delay="1600"></span></span></label>
-          <span class="ask-btn">Envoyer la demande</span>
+          <span class="ask-btn"><span class="ask-lbl">Envoyer la demande</span>
+            <span class="ask-hand">
+              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V9.5a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0v10l-1.6-1.6a2 2 0 0 0-2.8 2.8l3.6 3.6C6.7 20.3 8.5 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 0 0-4 0z" fill="#FFF7BA" stroke="#0D0B18" stroke-width="1.4"/><path d="M10 9v3M14 9.5V12M18 11v1.5" fill="none" stroke="#0D0B18" stroke-width="1.2"/></svg>
+            </span>
+          </span>
         </div>
+        <span class="ask-link"><i class="ask-dot"></i></span>
         <div class="ask-toast">
           <span class="tile c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span>
           <span><b>piqMind</b>Bonne nouvelle : le livre demandé est disponible.</span>
@@ -338,6 +350,34 @@
     </div>
   </section>
 
+  <!-- ============ GUIDES (BLOG) ============ -->
+  <section class="sec" id="guides" aria-labelledby="guides-titre">
+    <div class="sec-head reveal">
+      <span class="pill c-blue">Le blog</span>
+      <h2 id="guides-titre">Lire plus vite, aimer lire, retenir</h2>
+      <p>Ce qui nous a aidés à lire plus, et surtout à se souvenir de ce qu'on lit.</p>
+    </div>
+    <div class="grid">
+      <article class="fcard c-yellow reveal">
+        <h3><a href="blog/lecture-rapide/">Lecture rapide, est-ce que ça marche vraiment ?</a></h3>
+        <p>Comment lire vite sans perdre le fil, et ce qu'en disent les études.</p>
+      </article>
+      <article class="fcard c-green reveal">
+        <h3><a href="blog/lire-un-livre-en-15-minutes/">Lire un livre en 15 minutes, c'est possible ?</a></h3>
+        <p>Pas en entier. Mais on peut en garder l'essentiel, et voici comment.</p>
+      </article>
+      <article class="fcard c-coral reveal">
+        <h3><a href="blog/aimer-lire/">Comment aimer lire quand on n'y arrive pas</a></h3>
+        <p>Des livres commencés, jamais finis ? Ce qui nous a aidés à reprendre goût à la lecture.</p>
+      </article>
+      <article class="fcard c-blue reveal">
+        <h3><a href="blog/ecouter-un-livre/">Écouter un livre, ça compte vraiment ?</a></h3>
+        <p>Livre audio ou résumé audio, et comment retenir ce qu'on écoute.</p>
+      </article>
+    </div>
+    <p class="guides-all"><a href="blog/">Voir les 10 articles du blog</a></p>
+  </section>
+
   <!-- ============ FAQ ============ -->
   <section class="sec" id="faq" aria-labelledby="faq-titre">
     <div class="sec-head reveal">
@@ -346,6 +386,7 @@
     </div>
     <div class="faq reveal">
       <details><summary>Combien de livres propose piqMind ?</summary><p>Le catalogue approche les 1 000 livres, dans des catégories très variées : développement personnel, psychologie, argent, histoire, mais aussi comics ou cybermonde. De nouveaux titres arrivent régulièrement.</p></details>
+      <details><summary>Combien de temps faut-il pour un livre ?</summary><p>Environ 15 minutes. Chaque livre est découpé en une dizaine d’idées clés, à lire ou à écouter. <a href="blog/lire-un-livre-en-15-minutes/">On explique la méthode ici</a>.</p></details>
       <details><summary>Peut-on écouter les livres plutôt que les lire ?</summary><p>Oui. Chaque livre peut se lire ou s’écouter. Tu choisis une voix masculine ou féminine, et le texte défile pendant l’écoute.</p></details>
       <details><summary>Peut-on utiliser piqMind sans connexion ?</summary><p>Oui, avec Premium : tu télécharges les livres qui t’intéressent et tu les retrouves hors ligne.</p></details>
       <details><summary>Comment piqMind aide-t-il à retenir ce qu’on lit ?</summary><p>Après un livre, des quiz courts t’attendent, et des rappels de révision reviennent à des jours précis (le lendemain, quelques jours plus tard, puis au bout d’un mois) pour ancrer les idées avant de les oublier.</p></details>
@@ -356,7 +397,7 @@
 
   <!-- ============ APPEL FINAL ============ -->
   <section class="final reveal" aria-labelledby="final-titre">
-    <img src="assets/logo.png" alt="" width="76" height="76" loading="lazy">
+    <img src="assets/logo.png" alt="Logo piqMind" width="76" height="76" loading="lazy">
     <h2 id="final-titre">Ton prochain livre t’attend</h2>
     <p>Télécharge piqMind, choisis un sujet qui t’intrigue et écoute ta première idée en quelques minutes.</p>
     <div class="cta-row">
@@ -372,12 +413,15 @@
   <div class="wrap">
     <span>© 2026 piqMind</span>
     <nav aria-label="Liens légaux">
+      <a href="blog/">Blog</a>
       <a href="support.html">Aide et contact</a>
       <a href="confidentialite.html">Politique de confidentialité</a>
       <a href="conditions.html">Conditions d’utilisation</a>
     </nav>
   </div>
 </footer>
+<script>/* Ouverture en local (fichier) : les liens vers un dossier pointent vers son index.html */
+if (location.protocol === 'file:') document.querySelectorAll('a[href]').forEach(function (a) { var h = a.getAttribute('href'); if (/\/$/.test(h) && !/^[a-z]+:/i.test(h)) a.setAttribute('href', h + 'index.html'); });</script>
 <script src="assets/home.js" defer></script>
 </body>
 </html>
