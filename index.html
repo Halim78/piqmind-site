@@ -1,40 +1,373 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>piqMind — L’essentiel d’un livre en 15 minutes</title>
-<meta name="description" content="piqMind, l’app iPhone pour lire et écouter les idées clés des meilleurs livres en 15 minutes.">
-<meta name="theme-color" content="#0E0B18">
+<title>piqMind — Écouter, annoter et retenir les idées des livres</title>
+<meta name="description" content="Près de 1 000 livres résumés à écouter avec une voix réaliste. Surligne, garde tes citations et révise les idées clés grâce aux quiz et aux rappels. App iPhone.">
+<link rel="canonical" href="https://piqmind.app/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F7F0E1">
+<meta name="apple-itunes-app" content="app-id=6837823139">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="piqMind">
+<meta property="og:title" content="piqMind — Les idées des livres, à écouter et à retenir">
+<meta property="og:description" content="Près de 1 000 livres à écouter, annoter et réviser avec des quiz et des rappels.">
+<meta property="og:url" content="https://piqmind.app/">
+<meta property="og:image" content="https://piqmind.app/assets/ecrans/accueil.jpg">
+<meta property="og:image:alt" content="Écran d’accueil de l’app piqMind">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Satoshi-Black.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/books.css">
+<link rel="stylesheet" href="assets/home.css">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://piqmind.app/#org",
+      "name": "piqMind",
+      "url": "https://piqmind.app/",
+      "logo": "https://piqmind.app/assets/logo.png",
+      "email": "contact@piqmind.app"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://piqmind.app/#site",
+      "url": "https://piqmind.app/",
+      "name": "piqMind",
+      "inLanguage": "fr-FR",
+      "publisher": { "@id": "https://piqmind.app/#org" }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "piqMind",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": "fr",
+      "description": "Une app pour écouter les idées clés de près de 1 000 livres avec une voix réaliste, surligner des passages, garder ses citations et réviser grâce à des quiz et des rappels.",
+      "downloadUrl": "https://apps.apple.com/app/id6837823139",
+      "installUrl": "https://apps.apple.com/app/id6837823139",
+      "image": "https://piqmind.app/assets/logo.png",
+      "screenshot": [
+        "https://piqmind.app/assets/ecrans/accueil.jpg",
+        "https://piqmind.app/assets/ecrans/ecoute.jpg",
+        "https://piqmind.app/assets/ecrans/surlignage.jpg",
+        "https://piqmind.app/assets/ecrans/bibliotheque.jpg",
+        "https://piqmind.app/assets/ecrans/revision.jpg"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Téléchargement gratuit, abonnement Premium facultatif." },
+      "publisher": { "@id": "https://piqmind.app/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Combien de livres propose piqMind ?", "acceptedAnswer": { "@type": "Answer", "text": "Le catalogue approche les 1 000 livres, dans des catégories très variées : développement personnel, psychologie, argent, histoire, mais aussi comics ou cybermonde. De nouveaux titres arrivent régulièrement." } },
+        { "@type": "Question", "name": "Peut-on écouter les livres plutôt que les lire ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Chaque livre peut se lire ou s’écouter. Tu choisis une voix masculine ou féminine, et le texte défile pendant l’écoute." } },
+        { "@type": "Question", "name": "Peut-on utiliser piqMind sans connexion ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, avec Premium : tu télécharges les livres qui t’intéressent et tu les retrouves hors ligne." } },
+        { "@type": "Question", "name": "Comment piqMind aide-t-il à retenir ce qu’on lit ?", "acceptedAnswer": { "@type": "Answer", "text": "Après un livre, des quiz courts t’attendent, et des rappels de révision reviennent à des jours précis (le lendemain, quelques jours plus tard, puis au bout d’un mois) pour ancrer les idées avant de les oublier." } },
+        { "@type": "Question", "name": "Un livre manque au catalogue, que faire ?", "acceptedAnswer": { "@type": "Answer", "text": "Tu peux le demander directement dans l’app en indiquant son titre et son auteur. Chaque demande est étudiée, et tu es averti si le livre est ajouté." } },
+        { "@type": "Question", "name": "piqMind est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "L’app se télécharge gratuitement et une partie est accessible sans payer. L’abonnement Premium ouvre l’ensemble du catalogue, les nouveautés et la lecture hors ligne." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="landing">
-<div class="books" aria-hidden="true"></div>
+
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34">piqMind</a>
-    <nav class="nav" aria-label="Menu">
-      <a href="index.html" aria-current="page">Accueil</a>
+    <a class="brand" href="/"><img src="assets/logo.png" alt="" width="34" height="34">piqMind</a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a class="hide-sm" href="#demande">Demander un livre</a>
+      <a class="hide-sm" href="#faq">Questions</a>
       <a href="support.html">Aide</a>
-      <a class="hide-sm" href="confidentialite.html">Confidentialité</a>
     </nav>
+    <a class="nav-cta" href="https://apps.apple.com/app/id6837823139" rel="noopener" aria-label="Télécharger piqMind sur l’App Store">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>
+      Télécharger
+    </a>
   </div>
 </header>
+
 <main class="wrap">
-  <section class="hero">
-    <img class="logo" src="assets/logo.png" alt="Logo piqMind" width="112" height="112">
-    <h1>L’essentiel d’un livre<br><em>en 15 minutes.</em></h1>
-    <p class="lead">piqMind résume les grandes idées des meilleurs livres de développement personnel, d’argent, de psychologie et d’histoire. Tu lis ou tu écoutes, et tu retiens l’essentiel sans lire le livre en entier.</p>
-    <a class="btn" href="#" aria-disabled="true">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>
-      Bientôt sur l’App Store
-    </a>
-    <span class="soon">Disponible sur iPhone</span>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero2">
+    <div>
+      <span class="avail"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.160-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>Disponible sur iPhone</span>
+      <h1>Les idées des livres, <em>à écouter et à retenir.</em></h1>
+      <p class="lead">Explore près de <span class="tilt">1 000 livres</span> dans des univers variés.</p>
+      <ul class="lead-list">
+        <li><span class="ib c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>Écoute</span>avec des voix réalistes</li>
+        <li><span class="ib c-coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Garde</span>tes notes et tes citations</li>
+        <li><span class="ib c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Révise</span>l’essentiel avec des quiz et des rappels</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn" href="https://apps.apple.com/app/id6837823139" rel="noopener" aria-label="Télécharger piqMind sur l’App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>
+          Télécharger piqMind
+        </a>
+        <span class="note">Gratuit à télécharger</span>
+      </div>
+    </div>
+
+    <div class="phone-stage">
+      <div class="chip chip-1">
+        <span class="tile c-blue a-wave"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="bar" x="3" y="8" width="2.6" height="8" rx="1.3"/><rect class="bar" x="7.3" y="5" width="2.6" height="14" rx="1.3"/><rect class="bar" x="11.6" y="3" width="2.6" height="18" rx="1.3"/><rect class="bar" x="15.9" y="6" width="2.6" height="12" rx="1.3"/><rect class="bar" x="20.2" y="9" width="2.6" height="6" rx="1.3"/></svg></span>
+        <span>Écoute en cours<small>Voix féminine</small></span>
+      </div>
+      <div class="chip chip-2">
+        <span class="tile c-yellow a-spin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/><g class="spark"><path d="M12 0v1M2 9h1M21 9h1"/></g></svg></span>
+        <span>Idée 1 sur 9<small>La routinite aiguë</small></span>
+      </div>
+      <div class="chip chip-3">
+        <span class="tile c-green a-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path class="tick" d="m9 15 2 2 4-4"/></svg></span>
+        <span>Révision du jour<small>Quiz prêt</small></span>
+      </div>
+      <div class="demo">
+        <div class="phone float" id="demo-ecran" aria-live="polite">
+          <img class="on" src="assets/ecrans/accueil.jpg" width="506" height="1100" alt="Écran d’accueil de piqMind : reprise de lecture, livre du jour et recommandations personnalisées" fetchpriority="high">
+          <img src="assets/ecrans/ecoute.jpg" width="506" height="1100" loading="lazy" alt="Écoute d’une idée avec le texte surligné au fil de la voix">
+          <img src="assets/ecrans/surlignage.jpg" width="506" height="1100" loading="lazy" alt="Sélection d’un passage à enregistrer dans ses notes">
+          <img src="assets/ecrans/revision.jpg" width="506" height="1100" loading="lazy" alt="Calendrier de révision et quiz par idée">
+        </div>
+        <div class="demo-tabs" role="tablist" aria-label="Aperçu de l’app">
+          <button role="tab" aria-selected="true" aria-controls="demo-ecran">Découvrir</button>
+          <button role="tab" aria-selected="false" aria-controls="demo-ecran">Écouter</button>
+          <button role="tab" aria-selected="false" aria-controls="demo-ecran">Surligner</button>
+          <button role="tab" aria-selected="false" aria-controls="demo-ecran">Réviser</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat c-yellow reveal">
+      <span class="tile c-yellow a-bob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4v16H5zM10 4h4v16h-4z"/><path d="m15.5 5 3.8-1 2.7 15.5-3.8 1z"/></svg></span>
+      <strong>≈ <span class="count" data-count="1000">1 000</span></strong>
+      <span>livres à explorer</span>
+    </div>
+    <div class="stat c-blue reveal">
+      <span class="tile c-blue a-wave"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="bar" x="3" y="8" width="2.6" height="8" rx="1.3"/><rect class="bar" x="7.3" y="5" width="2.6" height="14" rx="1.3"/><rect class="bar" x="11.6" y="3" width="2.6" height="18" rx="1.3"/><rect class="bar" x="15.9" y="6" width="2.6" height="12" rx="1.3"/><rect class="bar" x="20.2" y="9" width="2.6" height="6" rx="1.3"/></svg></span>
+      <strong>2 voix</strong>
+      <span>masculine ou féminine</span>
+    </div>
+    <div class="stat c-green reveal">
+      <span class="tile c-green a-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path class="tick" d="m9 15 2 2 4-4"/></svg></span>
+      <ol class="frise" aria-label="Rappels de révision : J1, J3, J7, J14, J30 puis deux mois">
+        <li>J1</li><li>J3</li><li>J7</li><li>J14</li><li>J30</li><li>2 mois</li>
+      </ol>
+      <span>des rappels espacés pour ne rien oublier</span>
+    </div>
+  </div>
+
+  <!-- ============ CATALOGUE ============ -->
+  <section class="sec" aria-labelledby="catalogue">
+    <div class="sec-head reveal">
+      <span class="pill c-orange">Catalogue</span>
+      <h2 id="catalogue">Près de 1 000 livres, des comics au cybermonde</h2>
+      <p class="cat-lines">
+        <span>Grands classiques du développement personnel, psychologie, argent, histoire…</span>
+        <span>mais aussi des univers qu’on n’attend pas :</span>
+        <span class="cat-badges"><span class="ib c-coral">comics</span> <span class="ib c-green">dark web et hackers</span> <span class="ib c-blue">manga</span></span>
+        <span class="cat-end">De quoi suivre ta curiosité, où qu’elle t’emmène.</span>
+      </p>
+    </div>
+    <div class="cv-wall reveal">
+      <figure class="bk" style="--r:-7deg;--x:0.0%;--y:4%;--d:0.0s"><img src="assets/livres/jobs.jpg" width="320" height="460" loading="lazy" alt="Couverture de Steve Jobs, Walter Isaacson"><figcaption>Biographie</figcaption></figure>
+      <figure class="bk" style="--r:5deg;--x:16.4%;--y:14%;--d:-0.8s"><img src="assets/livres/claremont-phenix-noir.jpg" width="320" height="460" loading="lazy" alt="Couverture de X-Men : La Saga du Phénix noir, Chris Claremont et John Byrne"><figcaption>Comics</figcaption></figure>
+      <figure class="bk" style="--r:-4deg;--x:32.8%;--y:4%;--d:-1.6s"><img src="assets/livres/ormsby-darkest-web.jpg" width="320" height="460" loading="lazy" alt="Couverture de The Darkest Web, Eileen Ormsby"><figcaption>Dark web</figcaption></figure>
+      <figure class="bk" style="--r:6deg;--x:49.2%;--y:14%;--d:-2.4s"><img src="assets/livres/ikigai.jpg" width="320" height="460" loading="lazy" alt="Couverture de Ikigai, Héctor García et Francesc Miralles"><figcaption>Bien-être</figcaption></figure>
+      <figure class="bk" style="--r:-5deg;--x:65.6%;--y:4%;--d:-3.2s"><img src="assets/livres/oda-one-piece-tome-4.jpg" width="320" height="460" loading="lazy" alt="Couverture de One Piece, tome 4, Eiichirō Oda"><figcaption>Manga</figcaption></figure>
+      <figure class="bk" style="--r:4deg;--x:82.0%;--y:14%;--d:-4.0s"><img src="assets/livres/atomic.jpg" width="320" height="460" loading="lazy" alt="Couverture de Atomic Habits, James Clear"><figcaption>Habitudes</figcaption></figure>
+    </div>
+    <div class="marquee reveal" aria-hidden="true">
+      <ul>
+        <li><span>🧠</span>Psychologie</li><li><span>🌱</span>Développement personnel</li><li><span>💰</span>Argent</li><li><span>🦸</span>Comics</li><li><span>⏱️</span>Productivité</li><li><span>🏛️</span>Histoire</li><li><span>🕵️</span>Mystères du cybermonde</li><li><span>漫</span>Manga</li><li><span>🪄</span>Jeunesse</li>
+        <li><span>🧠</span>Psychologie</li><li><span>🌱</span>Développement personnel</li><li><span>💰</span>Argent</li><li><span>🦸</span>Comics</li><li><span>⏱️</span>Productivité</li><li><span>🏛️</span>Histoire</li><li><span>🕵️</span>Mystères du cybermonde</li><li><span>漫</span>Manga</li><li><span>🪄</span>Jeunesse</li>
+      </ul>
+    </div>
+    <p class="cat-note">Et bien d’autres catégories, enrichies au fil des semaines.</p>
+  </section>
+
+  <!-- ============ FONCTIONNALITÉS PRINCIPALES ============ -->
+  <section class="sec" id="fonctionnalites" aria-labelledby="fonctions">
+    <div class="sec-head reveal">
+      <span class="pill c-lavender">Écouter · Annoter · Retenir</span>
+      <h2 id="fonctions">Plus qu’un résumé : une méthode pour garder les idées</h2>
+      <p>Lire un livre, c’est bien. S’en souvenir trois mois plus tard, c’est mieux. piqMind t’accompagne du premier chapitre jusqu’à la révision.</p>
+    </div>
+
+    <article class="row c-blue reveal">
+      <div class="row-media">
+        <div class="player" id="extrait">
+          <div class="pl-top">
+            <img src="assets/livres/ormsby-darkest-web.jpg" width="320" height="460" alt="Couverture de The Darkest Web, Eileen Ormsby" loading="lazy">
+            <div>
+              <span class="pill c-green">Mystères du cybermonde</span>
+              <b>The Darkest Web</b>
+              <small>Eileen Ormsby · Idée 3 : Des tueurs à gages imaginaires</small>
+            </div>
+          </div>
+          <div class="pl-voices" role="radiogroup" aria-label="Choix de la voix">
+            <button type="button" role="radio" aria-checked="true" aria-label="Voix féminine" data-src="assets/audio/darkest-web-feminine.m4a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3.6 0-5.5 2.6-5.5 6v3.5c0 2.2-.8 3.6-1.8 4.6 1.6.9 3.4 1.2 4.8 1.2" fill="currentColor" opacity=".35"/><path d="M12 3c3.6 0 5.5 2.6 5.5 6v3.5c0 2.2.8 3.6 1.8 4.6-1.6.9-3.4 1.2-4.8 1.2" fill="currentColor" opacity=".35"/><circle cx="12" cy="10" r="3.6" fill="currentColor"/><path d="M5.5 21c.8-3.3 3.4-5.2 6.5-5.2s5.7 1.9 6.5 5.2" fill="currentColor"/></svg>Elle<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+            <button type="button" role="radio" aria-checked="false" aria-label="Voix masculine" data-src="assets/audio/darkest-web-masculine.m4a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 8.6C8.2 5.6 9.9 4 12 4s3.9 1.2 3.9 3.6c-1.3-.9-2.7-.7-3.9-.2-1.3.5-2.6.5-3.8 1.2z" fill="currentColor" opacity=".35"/><circle cx="12" cy="9.6" r="3.6" fill="currentColor"/><path d="M5 21c.8-3.4 3.6-5.4 7-5.4s6.2 2 7 5.4" fill="currentColor"/></svg>Lui<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+          </div>
+          <div class="pl-main">
+            <div class="pl-btn-wrap">
+              <span class="halo"></span><span class="halo halo-2"></span><span class="halo halo-3"></span>
+              <button type="button" class="pl-btn" aria-label="Écouter l’extrait de The Darkest Web">
+                <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1.5"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.5"/></svg>
+              </button>
+              <span class="hand" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V9.5a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0v10l-1.6-1.6a2 2 0 0 0-2.8 2.8l3.6 3.6C6.7 20.3 8.5 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 0 0-4 0z" fill="#FFF7BA" stroke="#0D0B18" stroke-width="1.4"/><path d="M10 9v3M14 9.5V12M18 11v1.5" fill="none" stroke="#0D0B18" stroke-width="1.2"/></svg>
+                <span class="hand-label">Clique pour essayer</span>
+              </span>
+            </div>
+            <div class="pl-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="pl-progress">
+            <span class="pl-cur">0:00</span>
+            <div class="pl-bar" role="slider" tabindex="0" aria-label="Position dans l’extrait" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+            <span class="pl-dur">0:52</span>
+          </div>
+          <p class="pl-text">Le cœur du livre porte sur des sites qui proposaient d’engager un tueur à gages. Le plus connu, Besa Mafia, se présentait comme un réseau de tueurs albanais. Ormsby a suivi de près ce site et montre qu’il s’agissait en réalité d’une escroquerie : personne n’était jamais tué. Le site encaissait les bitcoins des clients, inventait des excuses pour les retards, puis les faisait chanter. L’arnaque était presque parfaite, car les victimes ne pouvaient évidemment pas porter plainte. Mais le livre souligne un point glaçant : si les tueurs étaient faux, les clients, eux, étaient bien réels. Ormsby a pu consulter les échanges de ces clients avec le site, et découvrir les motivations souvent banales qui les poussaient : jalousie, dispute d’argent, divorce. Des gens ordinaires avaient sincèrement payé pour faire tuer un proche.</p>
+          <audio preload="none" src="assets/audio/darkest-web-feminine.m4a"></audio>
+        </div>
+      </div>
+      <div class="row-text">
+        <span class="tile c-blue a-wave"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="bar" x="3" y="8" width="2.6" height="8" rx="1.3"/><rect class="bar" x="7.3" y="5" width="2.6" height="14" rx="1.3"/><rect class="bar" x="11.6" y="3" width="2.6" height="18" rx="1.3"/><rect class="bar" x="15.9" y="6" width="2.6" height="12" rx="1.3"/><rect class="bar" x="20.2" y="9" width="2.6" height="6" rx="1.3"/></svg></span>
+        <h3>Écoute avec une voix qui sonne vrai</h3>
+        <p>Choisis une <strong>voix masculine ou féminine</strong> et laisse-toi porter. Le texte suit la lecture mot à mot : tu peux écouter les yeux fermés ou garder un œil sur la page.</p>
+        <p class="try"><span class="ib c-yellow">▶ À essayer</span> Lance l’extrait ci-contre : l’histoire vraie d’un faux site de tueurs à gages, racontée dans <em>The Darkest Web</em>.</p>
+        <div class="pills"><span class="pill c-blue">Voix réalistes</span><span class="pill c-cream">Vitesse réglable</span></div>
+      </div>
+    </article>
+
+    <article class="row c-coral reveal">
+      <div class="row-media"><div class="phone"><img src="assets/ecrans/surlignage.jpg" width="506" height="1100" loading="lazy" alt="Surlignage d’un passage dans piqMind avant de l’enregistrer dans ses notes"></div></div>
+      <div class="row-text">
+        <span class="tile c-coral a-wiggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg></span>
+        <h3>Surligne ce qui compte, retrouve-le en un instant</h3>
+        <p>Touche le premier mot, puis le dernier : le passage est sélectionné. Enregistre-le, il rejoint <strong>ton espace de notes</strong>, prêt à être relu.</p>
+        <ul><li>Passages importants classés par livre</li><li>Tes citations préférées au même endroit</li><li>Tes propres commentaires sur chaque lecture</li></ul>
+      </div>
+    </article>
+
+    <article class="row c-yellow reveal">
+      <div class="row-media"><div class="phone"><img src="assets/ecrans/bibliotheque.jpg" width="506" height="1100" loading="lazy" alt="Bibliothèque piqMind : livres terminés avec une note personnelle sur Atomic Habits"></div></div>
+      <div class="row-text">
+        <span class="tile c-yellow a-bob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4v16H5zM10 4h4v16h-4z"/><path d="m15.5 5 3.8-1 2.7 15.5-3.8 1z"/></svg></span>
+        <h3>Ta bibliothèque, avec tes pensées dedans</h3>
+        <p>Chaque livre lu prend place sur ton étagère. Ajoute un <strong>commentaire personnel</strong> sur ce que tu en as retenu, et retrouve tes lectures en cours, enregistrées, terminées ou téléchargées.</p>
+        <div class="pills"><span class="pill c-yellow">Commentaires</span><span class="pill c-green">Hors-ligne</span></div>
+      </div>
+    </article>
+
+    <article class="row c-green reveal">
+      <div class="row-media"><div class="phone"><img src="assets/ecrans/revision.jpg" width="506" height="1100" loading="lazy" alt="Calendrier de révision de piqMind : rappels de J0 à deux mois et quiz par idée"></div></div>
+      <div class="row-text">
+        <span class="tile c-green a-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path class="tick" d="m9 15 2 2 4-4"/></svg></span>
+        <h3>Révise juste avant d’oublier</h3>
+        <p>Des <strong>quiz courts</strong> reviennent à des jours précis : le lendemain, quelques jours après, puis un mois plus tard. Chaque révision tombe au bon moment, en s’appuyant sur la courbe de l’oubli d’Ebbinghaus.</p>
+        <div class="pills"><span class="pill c-green">Quiz</span><span class="pill c-orange">Série de jours</span><span class="pill c-lavender">Rappels</span></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ DEMANDE DE LIVRE ============ -->
+  <section class="sec" id="demande" aria-labelledby="demande-titre">
+    <div class="ask reveal">
+      <div class="ask-text">
+        <span class="pill c-orange"><span class="dot"></span>Le catalogue s’écrit aussi avec toi</span>
+        <h2 id="demande-titre">Ton livre n’y est pas ? <em>Demande-le.</em></h2>
+        <p>Il te manque un titre précis ? Indique simplement son <strong>titre</strong> et son <strong>auteur</strong> depuis l’app. On étudie chaque demande, et si le livre rejoint le catalogue, <strong>tu es prévenu</strong>.</p>
+        <ol class="ask-steps">
+          <li><span class="tile c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></span><span><strong>Tu proposes</strong>Titre et auteur, c’est tout.</span></li>
+          <li><span class="tile c-lavender a-pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span><span><strong>On étudie</strong>Chaque demande est lue par l’équipe.</span></li>
+          <li><span class="tile c-green a-wiggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><span><strong>Tu es averti</strong>Dès que le livre est disponible.</span></li>
+        </ol>
+        <p class="ask-note">Tous les livres ne peuvent pas être ajoutés, mais chaque demande compte.</p>
+      </div>
+      <div class="ask-demo" aria-hidden="true">
+        <div class="ask-card">
+          <div class="ask-head"><span class="tile c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M12 9v6M9 12h6"/></svg></span>Demander un livre</div>
+          <label>Titre<span class="field"><span class="typed" data-text="Le livre que tu cherches"></span></span></label>
+          <label>Auteur<span class="field"><span class="typed" data-text="Son auteur" data-delay="1600"></span></span></label>
+          <span class="ask-btn">Envoyer la demande</span>
+        </div>
+        <div class="ask-toast">
+          <span class="tile c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span>
+          <span><b>piqMind</b>Bonne nouvelle : le livre demandé est disponible.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUTRES FONCTIONNALITÉS ============ -->
+  <section class="sec" aria-labelledby="aussi">
+    <div class="sec-head reveal">
+      <h2 id="aussi">Et tout ce qui rend la lecture plus simple</h2>
+    </div>
+    <div class="grid">
+      <article class="fcard c-green reveal">
+        <span class="tile c-green a-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="arrow"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/></g><path d="M5 20h14"/></svg></span>
+        <h3>Écoute hors-ligne</h3>
+        <p>Télécharge tes livres avant un trajet ou un vol, et écoute-les sans réseau.</p>
+      </article>
+      <article class="fcard c-lavender reveal">
+        <span class="tile c-lavender a-pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6"/><path d="M14 7h4v4c0 3-2 5-4 6"/></svg></span>
+        <h3>Tes citations préférées</h3>
+        <p>Les phrases qui te marquent, rangées dans un onglet dédié, à relire quand tu veux.</p>
+      </article>
+      <article class="fcard c-orange reveal">
+        <span class="pill c-orange">Chaque jour</span>
+        <span class="tile c-orange a-spin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><g class="spark"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></span>
+        <h3>Ton livre du jour</h3>
+        <p>Une suggestion chaque jour et des recommandations selon les sujets que tu aimes.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec" id="faq" aria-labelledby="faq-titre">
+    <div class="sec-head reveal">
+      <span class="pill c-cream">FAQ</span>
+      <h2 id="faq-titre">Questions fréquentes</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Combien de livres propose piqMind ?</summary><p>Le catalogue approche les 1 000 livres, dans des catégories très variées : développement personnel, psychologie, argent, histoire, mais aussi comics ou cybermonde. De nouveaux titres arrivent régulièrement.</p></details>
+      <details><summary>Peut-on écouter les livres plutôt que les lire ?</summary><p>Oui. Chaque livre peut se lire ou s’écouter. Tu choisis une voix masculine ou féminine, et le texte défile pendant l’écoute.</p></details>
+      <details><summary>Peut-on utiliser piqMind sans connexion ?</summary><p>Oui, avec Premium : tu télécharges les livres qui t’intéressent et tu les retrouves hors ligne.</p></details>
+      <details><summary>Comment piqMind aide-t-il à retenir ce qu’on lit ?</summary><p>Après un livre, des quiz courts t’attendent, et des rappels de révision reviennent à des jours précis (le lendemain, quelques jours plus tard, puis au bout d’un mois) pour ancrer les idées avant de les oublier.</p></details>
+      <details><summary>Un livre manque au catalogue, que faire ?</summary><p>Tu peux le demander directement dans l’app en indiquant son titre et son auteur. Chaque demande est étudiée, et tu es averti si le livre est ajouté.</p></details>
+      <details><summary>piqMind est-il gratuit ?</summary><p>L’app se télécharge gratuitement et une partie est accessible sans payer. L’abonnement Premium ouvre l’ensemble du catalogue, les nouveautés et la lecture hors ligne. <a href="conditions.html">Voir les conditions</a>.</p></details>
+    </div>
+  </section>
+
+  <!-- ============ APPEL FINAL ============ -->
+  <section class="final reveal" aria-labelledby="final-titre">
+    <img src="assets/logo.png" alt="" width="76" height="76" loading="lazy">
+    <h2 id="final-titre">Ton prochain livre t’attend</h2>
+    <p>Télécharge piqMind, choisis un sujet qui t’intrigue et écoute ta première idée en quelques minutes.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://apps.apple.com/app/id6837823139" rel="noopener" aria-label="Télécharger piqMind sur l’App Store">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.43-.93-2.43-3.73zM14.06 5.75c.64-.78 1.07-1.85.95-2.93-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.07-.52 2.72-1.31z"/></svg>
+        Télécharger piqMind
+      </a>
+    </div>
   </section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 piqMind</span>
@@ -45,6 +378,6 @@
     </nav>
   </div>
 </footer>
-<script src="assets/books.js" defer></script>
+<script src="assets/home.js" defer></script>
 </body>
 </html>
