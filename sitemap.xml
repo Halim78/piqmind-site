@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://piqmind.app/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://piqmind.app/blog/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://piqmind.app/blog/aimer-lire/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/aimer-lire.jpg</image:loc></image:image></url>
+  <url><loc>https://piqmind.app/blog/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://piqmind.app/blog/aimer-lire/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/aimer-lire.jpg</image:loc></image:image></url>
   <url><loc>https://piqmind.app/blog/donner-gout-lecture-ado/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/donner-gout-lecture-ado.jpg</image:loc></image:image></url>
-  <url><loc>https://piqmind.app/blog/ecouter-un-livre/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/ecouter-un-livre.jpg</image:loc></image:image></url>
+  <url><loc>https://piqmind.app/blog/ecouter-un-livre/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/ecouter-un-livre.jpg</image:loc></image:image></url>
   <url><loc>https://piqmind.app/blog/lecture-rapide/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/lecture-rapide.jpg</image:loc></image:image></url>
   <url><loc>https://piqmind.app/blog/lire-plus-de-livres/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/lire-plus-de-livres.jpg</image:loc></image:image></url>
   <url><loc>https://piqmind.app/blog/lire-sans-son-telephone/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/lire-sans-son-telephone.jpg</image:loc></image:image></url>
@@ -15,4 +15,7 @@
   <url><loc>https://piqmind.app/support.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://piqmind.app/confidentialite.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://piqmind.app/conditions.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://piqmind.app/blog/application-livre-audio/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/application-livre-audio.jpg</image:loc></image:image></url>
+  <url><loc>https://piqmind.app/blog/livre-audio-rapide/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/livre-audio-rapide.jpg</image:loc></image:image></url>
+  <url><loc>https://piqmind.app/blog/meilleures-ventes-livres/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://piqmind.app/assets/blog/meilleures-ventes-livres.jpg</image:loc></image:image></url>
 </urlset>

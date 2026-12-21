@@ -650,3 +650,6 @@ html, body { overflow-x: clip; }
 @media (min-width: 601px) and (max-width: 900px) { .hero2 h1 { font-size: min(52px, 6.2vw); } }
 
 .guides-all { margin-top: 22px; text-align: center; font-weight: 800; }
+
+/* Titres en jaune crème (au lieu du doré marron) */
+.ask h2 em, .landing main .fcard h3 a:hover { color: #E8B800; }
