@@ -112,3 +112,8 @@
   .shot figcaption { align-items: center; font-size: 17px; }
   .post-cta { flex-direction: column; padding: 26px; }
 }
+
+/* Extrait audio dans un article */
+.post-body .extrait { margin: 24px 0; }
+.post-body .extrait audio { display: block; width: 100%; }
+.post-body .extrait figcaption { margin-top: 8px; font-size: 14px; opacity: .75; }
