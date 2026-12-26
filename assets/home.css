@@ -653,3 +653,59 @@ html, body { overflow-x: clip; }
 
 /* Titres en jaune crème (au lieu du doré marron) */
 .ask h2 em, .landing main .fcard h3 a:hover { color: #E8B800; }
+
+/* ---------- Tarifs : Gratuit / Premium ---------- */
+#tarifs { scroll-margin-top: 60px; }
+.offres { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 880px; margin: 0 auto; }
+.offre { display: flex; flex-direction: column; padding: 32px; border-radius: 28px; background: #fff; border: 1px solid rgba(28,23,48,.08); box-shadow: 0 10px 30px -20px rgba(28,23,48,.25); }
+.offre h3 { font-size: 22px; line-height: 1.3; letter-spacing: -.3px; font-weight: 900; }
+.offre-tete { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.offre-badge { padding: 4px 11px; border-radius: 999px; background: #FFF7BA; color: #0D0B18; font-size: 13px; font-weight: 700; }
+.offre-prix { margin-top: 12px; font-size: 17px; font-weight: 700; color: var(--text-2); }
+.offre-prix strong { font-size: 44px; line-height: 1.1; letter-spacing: -1.5px; font-weight: 900; color: var(--ink); }
+.offre-note { margin-top: 6px; color: var(--text-2); font-size: 15px; }
+.offre ul { list-style: none; display: grid; gap: 13px; margin: 24px 0 28px; padding-top: 24px; border-top: 1px solid rgba(28,23,48,.1); }
+.offre li { display: flex; align-items: flex-start; gap: 11px; font-size: 16px; font-weight: 700; line-height: 1.45; }
+.offre li small { display: block; font-size: 14px; font-weight: 500; color: var(--text-2); }
+.offre li sup { font-size: .65em; line-height: 0; }
+.offre-ic { flex-shrink: 0; display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: #0D0B18; color: #FFF7BA; }
+.offre-ic svg { width: 14px; height: 14px; }
+.offre li.non { color: rgba(28,23,48,.62); font-weight: 500; }
+.offre li.non .offre-ic { background: rgba(28,23,48,.08); color: rgba(28,23,48,.55); }
+.offre .btn { width: 100%; max-width: none; margin-top: auto; }
+.offre .sr, .offres-mini .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.offre-premium { background: #0D0B18; border-color: #0D0B18; color: #fff; box-shadow: 0 24px 50px -24px rgba(13,11,24,.6); }
+.offre-premium h3, .offre-premium .offre-prix strong { color: #FFF7BA; }
+.offre-premium .offre-prix, .offre-premium .offre-note, .offre-premium li small { color: rgba(255,255,255,.74); }
+.offre-premium ul { border-top-color: rgba(255,255,255,.16); }
+.offre-premium .offre-ic { background: #FFF7BA; color: #0D0B18; }
+.offre-premium .btn { background: #FFF7BA; color: #0D0B18; }
+.offre-premium .btn:hover { background: #FAD302; color: #0D0B18; }
+.offre-premium .btn:focus-visible { outline-color: #FFF7BA; }
+.offres-legal { max-width: 680px; margin: 22px auto 0; text-align: center; color: var(--text-2); font-size: 14px; text-wrap: pretty; }
+@media (max-width: 900px) { .landing .nav a[href="#demande"] { display: none; } }
+/* Mobile : un tableau compact remplace les deux cartes */
+.offres-mini { display: none; }
+@media (max-width: 760px) {
+  .offres { display: none; }
+  .offres-mini { display: block; max-width: 460px; margin: 0 auto; padding: 12px 12px 16px; border-radius: 24px; background: #fff; border: 1px solid rgba(28,23,48,.08); box-shadow: 0 10px 30px -20px rgba(28,23,48,.25); text-align: center; }
+  .offres-mini table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+  .offres-mini thead td { width: 45%; }
+  .offres-mini thead th { padding: 12px 2px 10px; font-size: 13px; font-weight: 700; line-height: 1.3; }
+  .offres-mini thead strong { display: block; margin-top: 2px; font-size: 20px; line-height: 1.2; letter-spacing: -.6px; font-weight: 900; white-space: nowrap; }
+  .offres-mini thead small { display: block; font-size: 11.5px; font-weight: 500; color: var(--text-2); }
+  .offres-mini tbody th, .offres-mini tbody td { height: 38px; border-top: 1px solid rgba(28,23,48,.08); font-size: 14px; font-weight: 700; line-height: 1.2; vertical-align: middle; }
+  .offres-mini tbody th { padding-left: 6px; text-align: left; white-space: nowrap; }
+  .offres-mini tr > :nth-child(3) { background: #0D0B18; color: #FFF7BA; border-top-color: rgba(255,255,255,.12); }
+  .offres-mini thead tr > :nth-child(3) { border-radius: 16px 16px 0 0; }
+  .offres-mini tbody tr:last-child > :nth-child(3) { border-radius: 0 0 16px 16px; }
+  .offres-mini thead tr > :nth-child(3) small { color: rgba(255,255,255,.74); }
+  .offres-mini .offre-ic { width: 20px; height: 20px; margin: 0 auto; }
+  .offres-mini .offre-ic svg { width: 12px; height: 12px; }
+  .offres-mini .offre-ic.non { background: rgba(28,23,48,.08); color: rgba(28,23,48,.55); }
+  .offres-mini tr > :nth-child(3) .offre-ic { background: #FFF7BA; color: #0D0B18; }
+  .offres-mini .btn { width: 60%; max-width: none; margin: 28px auto 16px; padding: 11px 10px; font-size: 14px; gap: 7px; white-space: nowrap; }
+  .offres-mini .btn svg { width: 16px; height: 16px; }
+  .offres-mini p { margin-top: 12px; font-size: 13px; color: var(--text-2); }
+  .offres-legal { margin-top: 16px; font-size: 12.5px; }
+}
